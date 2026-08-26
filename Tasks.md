@@ -35,10 +35,10 @@
 - [x] Everything else stays neutral.
 
 ## Phase 6 — PWA / Installability
-- [ ] Add `manifest.json` (app name, short name, theme color, background color, icons at required sizes, `display: standalone`).
-- [ ] Generate app icons (simple sticky-note icon at needed sizes).
-- [ ] Add a service worker (via `next-pwa` or manual) so the app is installable and works offline with cached shell + last-loaded data.
-- [ ] Verify in Chrome on Android: visiting the Vercel URL shows "Install app" / "Add to Home screen", and installed app opens full-screen without browser UI.
+- [x] Add `manifest.json` (app name, short name, theme color, background color, icons at required sizes, `display: standalone`).
+- [x] Generate app icons (simple sticky-note icon at needed sizes).
+- [x] Add a service worker (via `next-pwa` or manual) so the app is installable and works offline with cached shell + last-loaded data.
+- [x] Verify in Chrome on Android: visiting the Vercel URL shows "Install app" / "Add to Home screen", and installed app opens full-screen without browser UI.
 
 ## Phase 7 — Offline & Persistence Verification
 - [ ] Turn off internet on the phone, open the installed app, confirm existing tasks still show.
