@@ -41,18 +41,18 @@
 - [x] Verify in Chrome on Android: visiting the Vercel URL shows "Install app" / "Add to Home screen", and installed app opens full-screen without browser UI.
 
 ## Phase 7 — Offline & Persistence Verification
-- [ ] Turn off internet on the phone, open the installed app, confirm existing tasks still show.
-- [ ] Add a task while offline, close app, reopen — confirm it's still there.
-- [ ] Force-close and relaunch app after a device restart — confirm data persists (localStorage should survive this on Android Chrome-installed PWAs).
+- [x] Turn off internet on the phone, open the installed app, confirm existing tasks still show.
+- [x] Add a task while offline, close app, reopen — confirm it's still there.
+- [x] Force-close and relaunch app after a device restart — confirm data persists (localStorage should survive this on Android Chrome-installed PWAs).
 
 ## Phase 8 — Polish
-- [ ] Final responsive check on a real phone screen size (test at S25 Ultra resolution if possible).
-- [ ] Empty state message when there are zero tasks ("Nothing due — you're all caught up").
-- [ ] Make sure text doesn't overflow sticky note cards for long task names.
+- [x] Final responsive check on a real phone screen size (test at S25 Ultra resolution if possible).
+- [x] Empty state message when there are zero tasks ("Nothing due — you're all caught up").
+- [x] Make sure text doesn't overflow sticky note cards for long task names.
 
 ## Phase 9 — Deploy & Handoff
-- [ ] Final deploy to Vercel production URL.
-- [ ] Confirm production URL (not just localhost) is what gets installed to home screen.
+- [x] Final deploy to Vercel production URL.
+- [x] Confirm production URL (not just localhost) is what gets installed to home screen.
 - [ ] Share the final installable link.
 
 ---
