@@ -30,9 +30,9 @@
 - [x] (Optional, nice-to-have, not required) small satisfying animation on removal.
 
 ## Phase 5 — Urgency Visual Cues
-- [ ] Overdue tasks (deadline passed) get a distinct visual treatment (e.g. red border/tag).
-- [ ] Due today/tomorrow get a warning treatment (e.g. orange/yellow).
-- [ ] Everything else stays neutral.
+- [x] Overdue tasks (deadline passed) get a distinct visual treatment (e.g. red border/tag).
+- [x] Due today/tomorrow get a warning treatment (e.g. orange/yellow).
+- [x] Everything else stays neutral.
 
 ## Phase 6 — PWA / Installability
 - [ ] Add `manifest.json` (app name, short name, theme color, background color, icons at required sizes, `display: standalone`).
