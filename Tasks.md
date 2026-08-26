@@ -6,18 +6,18 @@
 
 ## Phase 0 — Project setup
 - [x] Init a Next.js (App Router) project.
-- [ ] Set up GitHub repo and connect it to Vercel for auto-deploy on push.
-- [ ] Confirm a basic "Hello World" page deploys successfully to a live Vercel URL.
+- [x] Set up GitHub repo and connect it to Vercel for auto-deploy on push.
+- [x] Confirm a basic "Hello World" page deploys successfully to a live Vercel URL.
 
 ## Phase 1 — Data model & storage
-- [ ] Define a Task shape: `{ id, text, deadline (nullable date/time), createdAt }`.
-- [ ] Build a small storage utility/hook to read/write an array of Tasks to `localStorage`.
-- [ ] Handle the empty state (no tasks yet) and corrupted/missing localStorage data gracefully.
+- [x] Define a Task shape: `{ id, text, deadline (nullable date/time), createdAt }`.
+- [x] Build a small storage utility/hook to read/write an array of Tasks to `localStorage`.
+- [x] Handle the empty state (no tasks yet) and corrupted/missing localStorage data gracefully.
 
 ## Phase 2 — Add Task UI
-- [ ] Build a simple form: text input for the task + optional date/time picker for deadline.
-- [ ] On submit: create a new Task, save to storage, clear the form.
-- [ ] Basic validation: don't allow adding an empty task.
+- [x] Build a simple form: text input for the task + optional date/time picker for deadline.
+- [x] On submit: create a new Task, save to storage, clear the form.
+- [x] Basic validation: don't allow adding an empty task.
 
 ## Phase 3 — Task List / Sticky Note Display
 - [ ] Render all tasks as sticky-note-style cards (title + deadline shown clearly).
