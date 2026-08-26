@@ -20,14 +20,14 @@
 - [x] Basic validation: don't allow adding an empty task.
 
 ## Phase 3 — Task List / Sticky Note Display
-- [ ] Render all tasks as sticky-note-style cards (title + deadline shown clearly).
-- [ ] Sort tasks by soonest deadline first; tasks with no deadline placed at the bottom.
-- [ ] Style pass: soft shadow, note-like color, slight random rotation per card for a "sticky note board" feel, mobile-first sizing.
+- [x] Render all tasks as sticky-note-style cards (title + deadline shown clearly).
+- [x] Sort tasks by soonest deadline first; tasks with no deadline placed at the bottom.
+- [x] Style pass: soft shadow, note-like color, slight random rotation per card for a "sticky note board" feel, mobile-first sizing.
 
 ## Phase 4 — Complete/Remove Task
-- [ ] Add a "done" action per card (checkbox, tap, or swipe).
-- [ ] On complete: remove the task from storage and from the UI immediately.
-- [ ] (Optional, nice-to-have, not required) small satisfying animation on removal.
+- [x] Add a "done" action per card (checkbox, tap, or swipe).
+- [x] On complete: remove the task from storage and from the UI immediately.
+- [x] (Optional, nice-to-have, not required) small satisfying animation on removal.
 
 ## Phase 5 — Urgency Visual Cues
 - [ ] Overdue tasks (deadline passed) get a distinct visual treatment (e.g. red border/tag).

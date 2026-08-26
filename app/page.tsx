@@ -1,10 +1,11 @@
 "use client";
 
 import TaskForm from "@/components/TaskForm";
+import TaskList from "@/components/TaskList";
 import { useTasks } from "@/hooks/useTasks";
 
 export default function Home() {
-  const { tasks, isLoaded, addTask } = useTasks();
+  const { tasks, isLoaded, addTask, removeTask } = useTasks();
 
   return (
     <main className="p-4 sm:p-8 max-w-4xl mx-auto min-h-screen">
@@ -18,10 +19,18 @@ export default function Home() {
       {/* Task Creation Form */}
       <TaskForm onAdd={addTask} />
 
-      {/* Placeholder for Task List (Phase 3) */}
-      <div className="mt-12 text-center text-stone-400 font-medium">
-        {isLoaded ? `You have ${tasks.length} tasks (List UI coming in Phase 3)` : "Loading..."}
-      </div>
+      {/* Task List / Empty State */}
+      {!isLoaded ? (
+        <div className="mt-12 text-center text-stone-400 font-medium animate-pulse">
+          Loading your sticky notes...
+        </div>
+      ) : tasks.length === 0 ? (
+        <div className="mt-12 text-center text-stone-400 font-medium">
+          Nothing due — you're all caught up!
+        </div>
+      ) : (
+        <TaskList tasks={tasks} onRemove={removeTask} />
+      )}
     </main>
   );
 }
